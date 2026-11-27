@@ -60,7 +60,7 @@ Both categorical and numerical variables
 The target variable was loan_status.
 Step 1: Importing Required Libraries
 The first phase of the project involved importing the necessary Python libraries.
-
+<img width="1791" height="716" alt="image" src="https://github.com/user-attachments/assets/ee5d809f-d65f-4bb3-912f-78783f5006c8" />
 
 These libraries formed the foundation for all subsequent preprocessing and machine learning operations.
 
@@ -78,6 +78,7 @@ Before building any model, I explored the dataset to understand its characterist
 Statistical Summary
 I generated descriptive statistics using:
 df.describe()
+<img width="1737" height="522" alt="image" src="https://github.com/user-attachments/assets/8d58ed7f-f8cf-49fe-a4b6-777e0b3f2684" />
 
 The output provided:
 Count
@@ -97,6 +98,7 @@ Step 4: Missing Value Analysis
 Data quality significantly affects model performance.
 To identify missing values, I performed:
 df.isna().sum()
+<img width="1332" height="507" alt="image" src="https://github.com/user-attachments/assets/f79e42b5-0127-4ab8-98c2-ef658115ab95" />
 
 Observation
 The dataset contained no missing values.
@@ -183,6 +185,10 @@ Training Set:
 Testing Set:
 854 records
 The training data was used to teach the model while the testing data was used to evaluate its performance on unseen examples.
+
+
+<img width="1432" height="620" alt="image" src="https://github.com/user-attachments/assets/028d6d9f-6e23-4f7b-a78d-b7203f1c457c" />
+
 Step 10: Feature Scaling
 The dataset contains features with significantly different ranges.
 For example:
@@ -208,6 +214,9 @@ It produces interpretable results.
 It serves as a strong baseline classification algorithm.
 Model creation:
 model = LogisticRegression()
+
+<img width="1311" height="377" alt="image" src="https://github.com/user-attachments/assets/ac4692bf-43e2-4a66-b02d-ad8f7e8e334c" />
+
 Training:
 model.fit(x_train_scaled, y_train)
 At this stage, the algorithm learned patterns linking applicant characteristics to loan approval decisions.
@@ -246,6 +255,9 @@ pk.dump(model, open('model.pkl', 'wb'))
 Save Scaler
 pk.dump(scaler, open('scaler.pkl', 'wb'))
 Saving these files eliminates the need to retrain the model every time predictions are required.
+
+<img width="1377" height="571" alt="image" src="https://github.com/user-attachments/assets/b08bf688-ed2d-467a-ac90-543d7851b778" />
+
 
 
 My Results Of This Project
